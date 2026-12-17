@@ -1,9 +1,9 @@
 # Atomic Transactions on MIFARE DESFire EVx Cards: Backup and Value Files with an ESP32
-**A Hands-On Guide to Crash-Safe Data Storage and Electronic Purses Using CommitTransaction, AbortTransaction, and an ST789 TFT Display**
+**A Hands-On Guide to Crash-Safe Data Storage and Electronic Purses Using CommitTransaction, AbortTransaction, and an ST7789 TFT Display**
 
 When building real-world NFC applications—such as electronic purses, prepaid ticketing, access counters, or tamper-evident configuration storage—a sudden RF field loss (tearing the card away mid-write) can corrupt plain files. MIFARE DESFire EV1, EV2, and EV3 smartcards solve this hardware-level challenge with **atomic transactions**, backed by two specialized file types: **Backup Data Files (`0xCB`)** and **Value Files (`0xCC`)**.
 
-In this tutorial, you will learn how both file types use an internal **shadow buffer** together with `CommitTransaction` (`0xC7`) and `AbortTransaction` (`0xA7`), and how to test them interactively on an ESP32 or ESP32-S3 via Serial Monitor and an ST789 TFT display.
+In this tutorial, you will learn how both file types use an internal **shadow buffer** together with `CommitTransaction` (`0xC7`) and `AbortTransaction` (`0xA7`), and how to test them interactively on an ESP32 or ESP32-S3 via Serial Monitor and an ST7789 TFT display.
 
 > **Part of the Series:** This article belongs to the **Mastering MIFARE DESFire EVx on ESP32** series on Medium. If you are new to DESFire fundamentals or AES-128 key authentication, please read **Mastering AES Authentication on MIFARE DESFire EVx NFC Cards with an ESP32** first—in this guide, AES authentication is used as an established security building block.
 
@@ -36,7 +36,7 @@ In this tutorial, you will learn how both file types use an internal **shadow bu
 - **Arduino IDE:** `v2.3.11` (macOS)
 - **ESP32 Board Package:** `v3.3.13` (set *Tools -> USB CDC On Boot -> Enabled* on ESP32-S3)
 - **`DESFire_AC` Library (`v1.0.1`):** Available on GitHub (`AndroidCrypto/DESFire_AC`) or via the Arduino Library Manager
-- **`LovyanGFX`:** SPI graphics driver for the `170 x 320 px` ST789 display
+- **`LovyanGFX`:** SPI graphics driver for the `170 x 320 px` ST7789 display
 - **`Adafruit_PN532` (`v1.3.4`, modified):** Packet buffer increased to `128` bytes (`#define PN532_PACKBUFFSIZ 128`)
 
 ---
