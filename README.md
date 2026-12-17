@@ -1,6 +1,6 @@
 # ESP32 Mifare DESFire Backup & Value Files
 
-This repository accompanies the article **Atomic Transactions on MIFARE DESFire EVx Cards: Backup and Value Files with an ESP32** published on Medium: [soon]
+This repository accompanies the article **Atomic Transactions on MIFARE DESFire EVx Cards: Backup and Value Files with an ESP32** published on Medium: https://medium.com/@androidcrypto/atomic-transactions-on-mifare-desfire-evx-cards-backup-and-value-files-with-an-esp32-c1fe043e5d32?sharedUserId=androidcrypto
 
 The full tutorial is also available directly in this repository as a Markdown Version: `Mifare_DESFire_EVx_Backup_And_Value_Files_Tutorial_EN.md`.
 
