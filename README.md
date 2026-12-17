@@ -16,10 +16,11 @@ The full tutorial is also available directly in this repository as a Markdown Ve
 ## Repository Contents
 
 - **`01_Backup_File_Serial_Only/`**: Backup Data File (`0xCB`) reader & writer controlled via Serial Monitor (`115200` baud).
-- **`02_Backup_File_Serial_And_Display/`**: Adds live transaction status and data rendering on a `170x320` ST789 TFT display (LovyanGFX).
+- **`02_Backup_File_Serial_And_Display/`**: Adds live transaction status and data rendering on a `170x320` ST7789 TFT display (LovyanGFX).
 - **`01_Value_File_Serial_Only/`**: Value File (`0xCC`) reader & writer (`Credit`, `Debit`, `GetValue`) via Serial Monitor.
-- **`02_Value_File_Serial_And_Display/`**: Adds live balance and staged-transaction feedback on the ST789 TFT display.
+- **`02_Value_File_Serial_And_Display/`**: Adds live balance and staged-transaction feedback on the ST7789 TFT display.
 - **`Adafruit_PN532_modified/`**: Pre-configured PN532 driver (`v1.3.4`).
+- **`Mifare_DESFire_EVx_Backup_And_Value_Files_Tutorial_EN.md`**: Complete English tutorial in Markdown format.
 
 ## Quick Usage (Serial Commands)
 
